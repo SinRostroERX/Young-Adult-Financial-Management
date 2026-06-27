@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Young Adult Financial Companion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <h1>Financial Companion Dashboard</h1>
+        
+        <div class="main-layout">
+            <!-- Left Side: Data Entry -->
+            <div class="card data-entry">
+                <h2>[ DATA ENTRY ENGINE ]</h2>
+                <div class="input-group">
+                    <label for="income">Monthly Income ($):</label>
+                    <input type="number" id="income" placeholder="e.g. 2000">
+                </div>
+                <div class="input-group">
+                    <label for="expenses">Monthly Expenses ($):</label>
+                    <input type="number" id="expenses" placeholder="e.g. 800">
+                </div>
+                <button id="generateBtn">GENERATE BUDGET</button>
+            </div>
+
+            <!-- Right Side: Dynamic Results -->
+            <div class="card results-viewport">
+                <h2>[ DYNAMIC RESULTS VIEWPORT ]</h2>
+                <ul class="budget-list">
+                    <li><strong>Needs (50%):</strong> <span id="needsDisplay">$0</span></li>
+                    <li><strong>Wants (30%):</strong> <span id="wantsDisplay">$0</span></li>
+                    <li><strong>Savings (20%):</strong> <span id="savingsDisplay">$0</span></li>
+                </ul>
+                <div class="balance-summary">
+                    <strong>Net Remaining Balance:</strong> <span id="balanceDisplay">$0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
